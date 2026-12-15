@@ -70,7 +70,7 @@ export default function FactCheckCatalogClient({
               type="button"
               onClick={() => setQuery('')}
               aria-label="Hapus kata kunci pencarian"
-              className="absolute right-2 top-1/2 inline-flex min-h-[40px] min-w-[40px] -translate-y-1/2 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-200"
+              className="absolute right-1.5 top-1/2 inline-flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-200"
             >
               <X className="h-5 w-5" aria-hidden="true" />
             </button>

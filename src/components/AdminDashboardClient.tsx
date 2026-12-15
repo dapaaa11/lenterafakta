@@ -114,6 +114,7 @@ export default function AdminDashboardClient({
         showToast('Gagal menyimpan pembaruan laporan ke Supabase.');
         return;
       }
+      router.refresh();
     }
 
     setReports((prev) =>

@@ -35,16 +35,16 @@ export default function Footer() {
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-5 text-sm text-slate-600">
           <p>&copy; 2026 LenteraFakta — Mata Kuliah Sosio Informatika.</p>
           <div className="flex flex-wrap items-center gap-4">
-            <Link href="/" className="hover:text-blue-900 hover:underline">
+            <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-blue-900 hover:underline">
               Katalog Cek Fakta
             </Link>
-            <Link href="/lapor" className="hover:text-blue-900 hover:underline">
+            <Link href="/lapor" className="inline-flex min-h-[44px] items-center hover:text-blue-900 hover:underline">
               Lapor Hoaks
             </Link>
-            <Link href="/literasi" className="hover:text-blue-900 hover:underline">
+            <Link href="/literasi" className="inline-flex min-h-[44px] items-center hover:text-blue-900 hover:underline">
               Modul Literasi
             </Link>
-            <Link href="/kuis" className="hover:text-blue-900 hover:underline">
+            <Link href="/kuis" className="inline-flex min-h-[44px] items-center hover:text-blue-900 hover:underline">
               Kuis Interaktif
             </Link>
           </div>

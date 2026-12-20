@@ -9,10 +9,10 @@ import {
   HelpCircle,
   Home,
   Menu,
-  ShieldCheck,
   UserCog,
   X,
 } from 'lucide-react';
+import BrandLogo from './BrandLogo';
 
 const NAV_ITEMS = [
   { href: '/', label: 'Cek Fakta', Icon: Home },
@@ -36,19 +36,9 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
         <Link
           href="/"
-          className="inline-flex min-h-[44px] items-center gap-2.5 rounded-xl px-1 text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-700"
+          className="inline-flex min-h-[44px] items-center rounded-xl px-1 text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-700"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-900 text-white">
-            <ShieldCheck className="h-6 w-6" aria-hidden="true" />
-          </span>
-          <span className="flex flex-col leading-tight">
-            <span className="text-lg font-extrabold tracking-tight text-blue-950">
-              LenteraFakta
-            </span>
-            <span className="text-xs font-medium text-slate-600">
-              Cek Fakta &amp; Literasi Digital
-            </span>
-          </span>
+          <BrandLogo />
         </Link>
 
         {/* Navigasi Desktop */}

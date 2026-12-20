@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Lock, ShieldCheck } from 'lucide-react';
+import { Lock } from 'lucide-react';
+import BrandLogo from './BrandLogo';
 
 export default function Footer() {
   return (
@@ -7,9 +8,8 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
         <div className="grid gap-6 md:grid-cols-2 md:items-start">
           <div>
-            <div className="mb-2 flex items-center gap-2 text-blue-950">
-              <ShieldCheck className="h-5 w-5 shrink-0" aria-hidden="true" />
-              <span className="text-base font-bold">LenteraFakta</span>
+            <div className="mb-2">
+              <BrandLogo iconClassName="h-8 w-8" showSubtitle={false} />
             </div>
             <p className="text-sm leading-relaxed text-slate-700">
               Aplikasi pendampingan literasi digital dan cek fakta hoaks untuk
